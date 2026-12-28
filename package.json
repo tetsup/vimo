@@ -1,0 +1,22 @@
+{
+  "name": "vimo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "format": "prettier --write \"{src,test}/**/*.js\" package.json"
+  },
+  "dependencies": {
+    "@hoobs/pam": "^1.0.5",
+    "neovim": "^5.4.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.0"
+  }
+}
